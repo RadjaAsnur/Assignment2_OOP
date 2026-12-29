@@ -44,8 +44,9 @@ public class Person {
         this.age = age;
     }
 
-    public String displayInfo() {
-        return toString();
+    public void displayInfo() {
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
 
     }
     @Override
@@ -53,4 +54,6 @@ public class Person {
         return id + " : " + name + " "
             + "(" + age +  " Year)";
     }
+
+
 }
